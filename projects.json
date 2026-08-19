@@ -1,0 +1,45 @@
+[
+    {
+        "title": "Portal Rakyat",
+        "category": "WEB DEVELOPMENT",
+        "description": "Portal informasi modern dengan tampilan profesional, sistem berita, dashboard, dan struktur yang responsif.",
+        "tags": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "url": "#"
+    },
+    {
+        "title": "Discord Management",
+        "category": "BOT DEVELOPMENT",
+        "description": "Sistem bot Discord dengan berbagai command untuk management, moderation, verification, dan automation.",
+        "tags": [
+            "Node.js",
+            "Discord.js"
+        ],
+        "url": "#"
+    },
+    {
+        "title": "Roblox Community",
+        "category": "ROBLOX",
+        "description": "Project komunitas Roblox dengan sistem group, role management, promotion, dan berbagai fitur pendukung.",
+        "tags": [
+            "Roblox",
+            "API",
+            "System"
+        ],
+        "url": "#"
+    },
+    {
+        "title": "Digital Platform",
+        "category": "DIGITAL PRODUCT",
+        "description": "Konsep platform digital dengan fokus pada user experience, visual minimalis, dan performa.",
+        "tags": [
+            "UI/UX",
+            "Web",
+            "Design"
+        ],
+        "url": "#"
+    }
+]
